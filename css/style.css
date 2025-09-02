@@ -1,0 +1,224 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F0F8FF; /* Azul claro */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #FFFFFF; /* Branco */
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+h1 {
+    color: #00008B; /* Azul escuro */
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.game-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 2px solid #FFD700; /* Amarelo */
+    border-radius: 10px;
+    background-color: #FFFACD; /* Limão Chiffon */
+}
+
+.question-text {
+    font-size: 1.4em;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.pista {
+    background-color: #FFEFD5; /* Papaia Batida */
+    border: 1px solid #FFD700; /* Amarelo */
+    border-left: 5px solid #FF4500; /* Laranja Vermelho */
+    padding: 10px 15px;
+    margin: 10px auto;
+    text-align: left;
+    font-style: italic;
+    max-width: 90%;
+    border-radius: 5px;
+}
+
+.pista:last-of-type {
+    margin-bottom: 25px;
+}
+
+.options-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.option-button {
+    background-color: #4169E1; /* Azul Royal */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    flex-grow: 1;
+    min-width: 200px;
+    max-width: 48%;
+}
+
+.option-button:hover {
+    background-color: #191970; /* Azul Meia-Noite */
+    transform: translateY(-3px);
+}
+
+.option-button:active {
+    transform: translateY(0);
+}
+
+.feedback {
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.feedback.correct {
+    color: #228B22; /* Verde Floresta */
+}
+
+.feedback.incorrect {
+    color: #DC143C; /* Carmesim */
+}
+
+.next-button, .start-button {
+    background-color: #B22222; /* Tijolo de Fogo */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.next-button:hover, .start-button:hover {
+    background-color: #8B0000; /* Vermelho Escuro */
+}
+
+.score-container {
+    margin-top: 30px;
+    font-size: 1.5em;
+    color: #00008B;
+}
+
+.score-container span {
+    font-weight: bold;
+}
+
+/* Estilos para a Rodada Relâmpago */
+.lightning-round-question {
+    font-size: 1.6em;
+    margin-bottom: 30px;
+    color: #8B0000; /* Vermelho escuro */
+}
+
+.lightning-round-answer {
+    font-size: 1.4em;
+    color: #006400; /* Verde escuro */
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.show-answer-button {
+    background-color: #FF8C00; /* Laranja escuro */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.show-answer-button:hover {
+    background-color: #E67E00;
+}
+
+.initial-screen-image {
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .question-text {
+        font-size: 1.2em;
+    }
+
+    .pista {
+        font-size: 0.9em;
+    }
+
+    .option-button {
+        font-size: 1em;
+        padding: 12px 20px;
+        min-width: 150px;
+        max-width: 100%;
+    }
+
+    .lightning-round-question {
+        font-size: 1.4em;
+    }
+
+    .initial-screen-image {
+        max-width: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .question-text {
+        font-size: 1em;
+    }
+
+    .option-button {
+        font-size: 0.9em;
+        padding: 10px 15px;
+    }
+
+    .next-button, .start-button {
+        padding: 12px 20px;
+        font-size: 1em;
+    }
+
+    .initial-screen-image {
+        max-width: 100px;
+    }
+}
+
+
